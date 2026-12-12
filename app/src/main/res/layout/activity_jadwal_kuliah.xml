@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="JADWAL KULIAH MINGGUAN"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#2563EB"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
+
+    <Button
+        android:id="@+id/btnSenin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Senin"/>
+
+    <Button
+        android:id="@+id/btnSelasa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Selasa"/>
+
+    <Button
+        android:id="@+id/btnRabu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rabu"/>
+
+    <Button
+        android:id="@+id/btnKamis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kamis"/>
+
+    <Button
+        android:id="@+id/btnJumat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jumat"/>
+
+    <Button
+        android:id="@+id/btnSabtu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sabtu"/>
+
+    <Button
+        android:id="@+id/btnSemuaJadwal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Lihat Semua Daftar Kuliah"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:backgroundTint="#2E7D32"
+        android:padding="12dp" />
+
+</LinearLayout>

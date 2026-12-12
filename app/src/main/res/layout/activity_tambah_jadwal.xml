@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FORM JADWAL KULIAH"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#2563EB"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/tvHari"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hari: Senin"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15dp"/>
+
+        <EditText
+            android:id="@+id/etMataKuliah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mata Kuliah"
+            android:inputType="textCapSentences"/>
+
+        <EditText
+            android:id="@+id/etJam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Jam (08.00 - 10.00)"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etKelas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kelas"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/etDosen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dosen"
+            android:inputType="textCapWords"/>
+
+        <EditText
+            android:id="@+id/etKeterangan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Keterangan"
+            android:gravity="top"
+            android:minLines="3"
+            android:inputType="textMultiLine"/>
+
+        <Button
+            android:id="@+id/btnSimpanJadwal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan Jadwal"
+            android:backgroundTint="#16A34A"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
